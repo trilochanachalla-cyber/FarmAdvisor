@@ -1,0 +1,191 @@
+{
+  "Rice": {
+    "yield": 3.8,
+    "price": 22000,
+    "fertilizer": "High",
+    "irrigation": "High",
+    "risk": "Medium"
+  },
+  "Wheat": {
+    "yield": 3.2,
+    "price": 21000,
+    "fertilizer": "Medium",
+    "irrigation": "Medium",
+    "risk": "Low"
+  },
+  "Maize": {
+    "yield": 3.5,
+    "price": 18500,
+    "fertilizer": "Medium",
+    "irrigation": "Medium",
+    "risk": "Medium"
+  },
+  "Barley": {
+    "yield": 2.8,
+    "price": 20000,
+    "fertilizer": "Low",
+    "irrigation": "Low",
+    "risk": "Low"
+  },
+  "Sorghum": {
+    "yield": 2.0,
+    "price": 18000,
+    "fertilizer": "Low",
+    "irrigation": "Low",
+    "risk": "Medium"
+  },
+  "Pearl Millet": {
+    "yield": 2.2,
+    "price": 17500,
+    "fertilizer": "Low",
+    "irrigation": "Low",
+    "risk": "Medium"
+  },
+  "Chickpea": {
+    "yield": 1.1,
+    "price": 60000,
+    "fertilizer": "Low",
+    "irrigation": "Low",
+    "risk": "Low"
+  },
+  "Pigeonpea": {
+    "yield": 1.2,
+    "price": 65000,
+    "fertilizer": "Low",
+    "irrigation": "Low",
+    "risk": "Medium"
+  },
+  "Lentil": {
+    "yield": 1.0,
+    "price": 58000,
+    "fertilizer": "Low",
+    "irrigation": "Low",
+    "risk": "Medium"
+  },
+  "Moong": {
+    "yield": 1.0,
+    "price": 70000,
+    "fertilizer": "Low",
+    "irrigation": "Low",
+    "risk": "Medium"
+  },
+  "Urad": {
+    "yield": 1.0,
+    "price": 68000,
+    "fertilizer": "Low",
+    "irrigation": "Low",
+    "risk": "Medium"
+  },
+  "Soybean": {
+    "yield": 2.5,
+    "price": 45000,
+    "fertilizer": "Medium",
+    "irrigation": "Medium",
+    "risk": "Medium"
+  },
+  "Groundnut": {
+    "yield": 2.0,
+    "price": 50000,
+    "fertilizer": "Medium",
+    "irrigation": "Medium",
+    "risk": "Medium"
+  },
+  "Mustard": {
+    "yield": 1.5,
+    "price": 48000,
+    "fertilizer": "Medium",
+    "irrigation": "Low",
+    "risk": "Low"
+  },
+  "Sunflower": {
+    "yield": 1.8,
+    "price": 47000,
+    "fertilizer": "Medium",
+    "irrigation": "Low",
+    "risk": "Medium"
+  },
+  "Sesame": {
+    "yield": 1.0,
+    "price": 90000,
+    "fertilizer": "Low",
+    "irrigation": "Low",
+    "risk": "High"
+  },
+  "Cotton": {
+    "yield": 2.0,
+    "price": 55000,
+    "fertilizer": "High",
+    "irrigation": "Medium",
+    "risk": "High"
+  },
+  "Jute": {
+    "yield": 2.5,
+    "price": 40000,
+    "fertilizer": "Medium",
+    "irrigation": "High",
+    "risk": "Medium"
+  },
+  "Sugarcane": {
+    "yield": 70,
+    "price": 3200,
+    "fertilizer": "High",
+    "irrigation": "High",
+    "risk": "Medium"
+  },
+  "Tea": {
+    "yield": 2.5,
+    "price": 120000,
+    "fertilizer": "High",
+    "irrigation": "High",
+    "risk": "High"
+  },
+  "Coffee": {
+    "yield": 1.0,
+    "price": 200000,
+    "fertilizer": "High",
+    "irrigation": "High",
+    "risk": "High"
+  },
+  "Potato": {
+    "yield": 25,
+    "price": 15000,
+    "fertilizer": "High",
+    "irrigation": "High",
+    "risk": "Medium"
+  },
+  "Onion": {
+    "yield": 20,
+    "price": 18000,
+    "fertilizer": "High",
+    "irrigation": "High",
+    "risk": "High"
+  },
+  "Tomato": {
+    "yield": 30,
+    "price": 12000,
+    "fertilizer": "High",
+    "irrigation": "High",
+    "risk": "High"
+  },
+  "Chili": {
+    "yield": 1.5,
+    "price": 150000,
+    "fertilizer": "High",
+    "irrigation": "Medium",
+    "risk": "High"
+  },
+  "Banana": {
+    "yield": 40,
+    "price": 10000,
+    "fertilizer": "High",
+    "irrigation": "High",
+    "risk": "Medium"
+  },
+  "Mango": {
+    "yield": 10,
+    "price": 25000,
+    "fertilizer": "Medium",
+    "irrigation": "Medium",
+    "risk": "Medium"
+  }
+}

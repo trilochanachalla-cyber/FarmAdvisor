@@ -1,0 +1,191 @@
+{
+  "Rice": {
+    "NPK": {"N": "80-150", "P2O5": "30-60", "K2O": "30-80"},
+    "Temperature": "20-35",
+    "Humidity": "70-90",
+    "Soil_pH": "5.5-7.0",
+    "Rainfall_mm_per_year": "1000-2000"
+  },
+  "Wheat": {
+    "NPK": {"N": "100-180", "P2O5": "40-60", "K2O": "20-60"},
+    "Temperature": "10-25",
+    "Humidity": "50-75",
+    "Soil_pH": "6.0-8.0",
+    "Rainfall_mm_per_year": "300-1000"
+  },
+  "Maize": {
+    "NPK": {"N": "100-200", "P2O5": "40-80", "K2O": "40-120"},
+    "Temperature": "18-27",
+    "Humidity": "50-75",
+    "Soil_pH": "5.5-7.5",
+    "Rainfall_mm_per_year": "500-800"
+  },
+  "Barley": {
+    "NPK": {"N": "50-120", "P2O5": "30-60", "K2O": "20-60"},
+    "Temperature": "12-25",
+    "Humidity": "40-60",
+    "Soil_pH": "6.0-8.0",
+    "Rainfall_mm_per_year": "300-600"
+  },
+  "Sorghum": {
+    "NPK": {"N": "40-120", "P2O5": "20-50", "K2O": "20-80"},
+    "Temperature": "20-30",
+    "Humidity": "30-70",
+    "Soil_pH": "5.5-7.5",
+    "Rainfall_mm_per_year": "400-800"
+  },
+  "Pearl_Millet": {
+    "NPK": {"N": "30-80", "P2O5": "20-40", "K2O": "20-60"},
+    "Temperature": "25-35",
+    "Humidity": "30-60",
+    "Soil_pH": "5.5-7.5",
+    "Rainfall_mm_per_year": "200-500"
+  },
+  "Chickpea": {
+    "NPK": {"N": "10-40", "P2O5": "20-40", "K2O": "20-40"},
+    "Temperature": "15-30",
+    "Humidity": "40-60",
+    "Soil_pH": "6.0-8.0",
+    "Rainfall_mm_per_year": "400-1000"
+  },
+  "Pigeonpea": {
+    "NPK": {"N": "15-40", "P2O5": "20-40", "K2O": "20-40"},
+    "Temperature": "20-35",
+    "Humidity": "50-75",
+    "Soil_pH": "5.5-7.5",
+    "Rainfall_mm_per_year": "600-1200"
+  },
+  "Lentil": {
+    "NPK": {"N": "15-30", "P2O5": "20-40", "K2O": "20-40"},
+    "Temperature": "10-25",
+    "Humidity": "40-60",
+    "Soil_pH": "6.0-8.0",
+    "Rainfall_mm_per_year": "300-600"
+  },
+  "Moong (Mung)": {
+    "NPK": {"N": "15-40", "P2O5": "20-40", "K2O": "20-40"},
+    "Temperature": "25-35",
+    "Humidity": "50-75",
+    "Soil_pH": "6.0-7.5",
+    "Rainfall_mm_per_year": "500-750"
+  },
+  "Urad (Black_gram)": {
+    "NPK": {"N": "15-40", "P2O5": "20-40", "K2O": "20-40"},
+    "Temperature": "25-35",
+    "Humidity": "50-75",
+    "Soil_pH": "6.0-7.5",
+    "Rainfall_mm_per_year": "500-900"
+  },
+  "Soybean": {
+    "NPK": {"N": "15-40", "P2O5": "40-60", "K2O": "40-80"},
+    "Temperature": "20-30",
+    "Humidity": "60-80",
+    "Soil_pH": "6.0-7.5",
+    "Rainfall_mm_per_year": "500-1000"
+  },
+  "Groundnut": {
+    "NPK": {"N": "15-40", "P2O5": "40-80", "K2O": "40-100"},
+    "Temperature": "20-30",
+    "Humidity": "60-80",
+    "Soil_pH": "5.5-6.5",
+    "Rainfall_mm_per_year": "500-1000"
+  },
+  "Mustard": {
+    "NPK": {"N": "40-80", "P2O5": "40-60", "K2O": "20-40"},
+    "Temperature": "10-25",
+    "Humidity": "50-70",
+    "Soil_pH": "6.0-7.5",
+    "Rainfall_mm_per_year": "400-900"
+  },
+  "Sunflower": {
+    "NPK": {"N": "40-90", "P2O5": "30-60", "K2O": "40-100"},
+    "Temperature": "20-30",
+    "Humidity": "30-60",
+    "Soil_pH": "6.0-7.5",
+    "Rainfall_mm_per_year": "400-800"
+  },
+  "Sesame": {
+    "NPK": {"N": "15-40", "P2O5": "20-40", "K2O": "20-40"},
+    "Temperature": "25-35",
+    "Humidity": "40-60",
+    "Soil_pH": "6.0-7.5",
+    "Rainfall_mm_per_year": "500-650"
+  },
+  "Cotton": {
+    "NPK": {"N": "80-150", "P2O5": "40-80", "K2O": "40-120"},
+    "Temperature": "20-32",
+    "Humidity": "50-70",
+    "Soil_pH": "5.5-8.0",
+    "Rainfall_mm_per_year": "500-1200"
+  },
+  "Jute": {
+    "NPK": {"N": "60-120", "P2O5": "30-60", "K2O": "30-80"},
+    "Temperature": "25-35",
+    "Humidity": "70-90",
+    "Soil_pH": "5.5-7.5",
+    "Rainfall_mm_per_year": "1500-2500"
+  },
+  "Sugarcane": {
+    "NPK": {"N": "120-250", "P2O5": "40-80", "K2O": "120-250"},
+    "Temperature": "20-35",
+    "Humidity": "60-80",
+    "Soil_pH": "6.0-8.0",
+    "Rainfall_mm_per_year": "1000-2000"
+  },
+  "Tea": {
+    "NPK": {"N": "150-300", "P2O5": "30-100", "K2O": "150-300"},
+    "Temperature": "18-30",
+    "Humidity": "70-90",
+    "Soil_pH": "4.5-5.5",
+    "Rainfall_mm_per_year": "1500-3000"
+  },
+  "Coffee": {
+    "NPK": {"N": "100-200", "P2O5": "20-60", "K2O": "100-200"},
+    "Temperature": "18-24 (Arabica), 24-30 (Robusta)",
+    "Humidity": "60-80",
+    "Soil_pH": "5.0-6.5",
+    "Rainfall_mm_per_year": "1200-2500"
+  },
+  "Potato": {
+    "NPK": {"N": "120-250", "P2O5": "50-120", "K2O": "150-250"},
+    "Temperature": "15-20",
+    "Humidity": "60-80",
+    "Soil_pH": "5.0-6.5",
+    "Rainfall_mm_per_year": "500-750"
+  },
+  "Onion": {
+    "NPK": {"N": "80-200", "P2O5": "40-100", "K2O": "40-150"},
+    "Temperature": "15-25",
+    "Humidity": "60-70",
+    "Soil_pH": "6.0-7.5",
+    "Rainfall_mm_per_year": "500-800"
+  },
+  "Tomato": {
+    "NPK": {"N": "100-200", "P2O5": "40-80", "K2O": "100-200"},
+    "Temperature": "18-27",
+    "Humidity": "60-90",
+    "Soil_pH": "5.5-7.0",
+    "Rainfall_mm_per_year": "600-1000"
+  },
+  "Chili": {
+    "NPK": {"N": "100-200", "P2O5": "40-100", "K2O": "100-200"},
+    "Temperature": "20-30",
+    "Humidity": "60-80",
+    "Soil_pH": "6.0-7.5",
+    "Rainfall_mm_per_year": "500-1000"
+  },
+  "Banana": {
+    "NPK": {"N": "200-400", "P2O5": "40-100", "K2O": "300-800"},
+    "Temperature": "26-30",
+    "Humidity": "75-85",
+    "Soil_pH": "6.0-7.5",
+    "Rainfall_mm_per_year": "1000-2500"
+  },
+  "Mango": {
+    "NPK": {"N": "150-400", "P2O5": "30-100", "K2O": "150-400"},
+    "Temperature": "24-30",
+    "Humidity": "50-80",
+    "Soil_pH": "5.5-7.5",
+    "Rainfall_mm_per_year": "750-2500"
+  }
+}
